@@ -1,5 +1,5 @@
 ### DISCLAIMER
-**I am not responsible for bricked devices, dead SD cards, thermonuclear war. Please do some research if you have any concerns about the abilities before doing this experiment YOU are choosing to make these modifications, and if you point the finger at me for messing up your device, you get to keep both pieces (the phone and the equipments)*
+**I am not responsible for bricked devices, dead SD cards, thermonuclear war. Please do some research if you have any concerns about the abilities before doing this experiment YOU are choosing to make these modifications, and if you point the finger at me for messing up your device, you get to keep both pieces (the phone and the equipments)**
 
 ### Requirements:
 - A phone, that is fast enough, or just have decent specs like 3 GB of RAM or 4.
