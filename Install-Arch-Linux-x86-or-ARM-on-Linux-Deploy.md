@@ -14,7 +14,7 @@ Download Linux Deploy: https://play.google.com/store/apps/details?id=ru.meefik.l
 After done, launch the app and move on to settings, in there:
 
 - Select Arch Linux as your distro.
-- For architecture, if your phone is 64-bit on ARM, choose aarch64, if you don't know what is your architecture, google for your phone CPU and see what is the architecture of your CPU, **DO NOT SELECT 64-BIT IF YOU PHONE ISN'T 64-BIT, OR IT WILL NOT WORK.**
+- For architecture, if your phone is 64-bit on ARM, choose aarch64, if you don't know what is your architecture, google for your phone CPU and see what is the architecture of your CPU, **DO NOT SELECT 64-BIT IF YOUR PHONE ISN'T 64-BIT, OR IT WILL NOT WORK.**
 - Select the mirror, but I'd recommend you left it default, it is much more stable than custom mirrors.
 - For disk size, that's your own choice but i'd recommend about 6 GB as minimum.
 - For file system, select ext4.
