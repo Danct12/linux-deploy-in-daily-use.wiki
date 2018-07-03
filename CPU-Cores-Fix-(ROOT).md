@@ -18,7 +18,7 @@ Now you have full access over cores you want to turn on and off, go back to CPU 
 
 ![](https://cdn.discordapp.com/attachments/370595587097362456/463619407852077079/Screenshot_Kernel_Adiutor_20180703-151649.png)
 
-Now start Linux Deploy and check gnome-system-monitor, enjoy!
+Now start Linux Deploy and check gnome-system-monitor, and try `dd if=/dev/zero of=/dev/null &` 8 times if you have a octa-core processor to see if it's working. You can abort the stress test by `pkill dd`
 ![tehe!](https://cdn.discordapp.com/attachments/370595587097362456/463622850574680065/Screenshot_XServer_XSDL_20180703-153123.png)
 
 And if I want to revert the changes, it's easy, just reverse the settings that you changed, or even easier, just reboot the device.
