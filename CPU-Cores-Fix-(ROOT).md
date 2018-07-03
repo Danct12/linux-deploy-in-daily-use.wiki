@@ -1,4 +1,4 @@
-**Unfortunately, this will not work for non-rooted users.**
+# Unfortunately, this will not work for non-rooted users.
 
 After you installed Linux on Linux Deploy, you find that the it's only running on a thread when you check gnome-system-monitor (or any task managers), and it's driving you crazy because how painful it is to use.
 
@@ -23,5 +23,8 @@ Now start Linux Deploy and check gnome-system-monitor, and try `dd if=/dev/zero 
 
 And if I want to revert the changes, it's easy, just reverse the settings that you changed, or even easier, just reboot the device.
 
-WARNING:
-This might increase heat and will consume more battery power, so if you want to save battery, or don't want it to be too hot, be careful with the settings.
+## WARNING:
+**This might increase heat and will consume more battery power, so if you want to save battery, or don't want it to be too hot, be careful with the settings.**
+
+## DISCLAIMER:
+**I will not take responsible if your phone burst into flames or turned into something that is usable as a brick.**
