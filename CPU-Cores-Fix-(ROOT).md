@@ -27,4 +27,4 @@ And if I want to revert the changes, it's easy, just reverse the settings that y
 **This might increase heat and will consume more battery power, so if you want to save battery, or don't want it to be too hot, be careful with the settings.**
 
 ## DISCLAIMER:
-**I will not take responsible if your phone burst into flames or turned into something that is usable as a brick.**
+**I won't be responsible if your phone burst into flames or turned into something that is usable as a brick.**
