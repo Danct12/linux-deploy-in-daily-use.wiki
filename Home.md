@@ -1,3 +1,4 @@
-Welcome to the linux-deploy-in-daily-use wiki!
+Welcome to the Linux Deploy in daily use Wiki!
+Here, you can find some useful information for Linux Deploy, optimizing, installation guide, or maybe more.
 
-Check the side panel for wiki to installation guide :D
+Right now I don't know what to add in this Home page, but you can check the right bar for something i already wrote.
