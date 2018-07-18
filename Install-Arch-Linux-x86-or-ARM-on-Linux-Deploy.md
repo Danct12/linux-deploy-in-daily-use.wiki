@@ -3,7 +3,7 @@
 
 ### Requirements:
 - A phone, that is fast enough, or just have decent specs like 3 GB of RAM or 4.
-- Android 5 or above, in this case, I use Oreo (Resurrection Remix 6.0.0)
+- Android 4 or above (**meefik ended support for android 3 and below**), in this case, I use Oreo (Resurrection Remix 6.0.0)
 - Bootloader unlocked, rooted. (If you don't have root, you can use proot instead of chroot in the settings, but that's no fun)
 - A kernel that supports loop devices
 - Physical keyboard/mouse (optional, but recommended for a full experience)
