@@ -4,7 +4,7 @@
 ### Requirements:
 - A phone, that is fast enough, or just have decent specs like 3 GB of RAM or 4.
 - Android 5 or above, in this case, I use Oreo (Resurrection Remix 6.0.0)
-- Bootloader unlocked, rooted.
+- Bootloader unlocked, rooted. (If you don't have root, you can use proot instead of chroot in the settings, but that's no fun)
 - A kernel that supports loop devices
 - Physical keyboard/mouse (optional, but recommended for a full experience)
 
@@ -14,7 +14,7 @@ Download Linux Deploy: https://play.google.com/store/apps/details?id=ru.meefik.l
 After done, launch the app and move on to settings, in there:
 
 - Select Arch Linux as your distro.
-- For architecture, if your phone is 64-bit on ARM, choose aarch64, if you don't know what is your architecture, google for your phone CPU and see what is the architecture of your CPU, **DO NOT SELECT 64-BIT IF YOUR PHONE ISN'T 64-BIT, OR IT WILL NOT WORK.**
+- For architecture, if your phone is 64-bit on ARM, choose aarch64, if you don't know what is your architecture, google for your phone CPU and see what is the architecture of your CPU, you can however use x86 emulation on Linux Deploy, by selecting x86_64 (64-bit) or i686 (32-bit), but this will only work if your kernel is compiled to support binfmt_misc. Otherwise, **DO NOT SELECT 64-BIT IF YOUR PHONE ISN'T 64-BIT, OR IT WILL NOT WORK. AND MAKE SURE YOU SELECTED THE CORRECT ARCHITECTURE..**
 - Select the mirror, but I'd recommend you left it default, it is much more stable than custom mirrors.
 - For disk size, that's your own choice but i'd recommend about 6 GB as minimum.
 - For file system, select ext4.
@@ -27,4 +27,4 @@ When you see > deploy at the end , it's done, you can start it now.
 
 You can do SSH to your phone, in case if you want to do modifications.
 
-Next time, I'll show you how to setup a custom WM or a custom DE if you don't like any of those DE.
+If you don't like any of those desktop environment, you can switch by following here: https://github.com/Danct12/linux-deploy-in-daily-use/wiki/Use-a-different-DE-or-WM
