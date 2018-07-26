@@ -1,9 +1,6 @@
-### DISCLAIMER
-**I am not responsible for bricked devices, dead SD cards, thermonuclear war. Please do some research if you have any concerns about the abilities before doing this experiment YOU are choosing to make these modifications, and if you point the finger at me for messing up your device, you get to keep both pieces (the phone and the equipments)**
-
 ### Requirements:
 - A phone, that is fast enough, or just have decent specs like 3 GB of RAM or 4.
-- Android 4 or above (**meefik ended support for android 3 and below**), in this case, I use Oreo (Resurrection Remix 6.0.0)
+- Android 4 or above (**meefik ended support for android 3 and below**), in this case, I use Oreo (Resurrection Remix 6.0.0), which is Android 8.1.0
 - Bootloader unlocked, rooted. (If you don't have root, you can use proot instead of chroot in the settings, but that's no fun)
 - A kernel that supports loop devices
 - Physical keyboard/mouse (optional, but recommended for a full experience)
@@ -23,7 +20,7 @@ After done, launch the app and move on to settings, in there:
 
 After done, click back, and click the 3 dots icon on top right corner, then click "Install", let it do, and when a Superuser request box pops up, allow it and sit back, no hands. You probably want to go and change the display turn off time to none.
 
-When you see > deploy at the end , it's done, you can start it now.
+When you see `> deploy` at the end , it's done, you can start it now.
 
 You can do SSH to your phone, in case if you want to do modifications.
 
